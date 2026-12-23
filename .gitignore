@@ -1,1 +1,9 @@
 __MACOSX/
+
+# Copias y versiones numeradas de TouchDesigner
+Backup/
+macarena-en-movimiento-touchdesigner.*.toe
+plugins/Plugins.json
+
+# Videos exportados
+movieout*.mov
